@@ -1,2 +1,2 @@
 FROM ubuntu:latest
-CMD /bin/bash 
+CMD ["echo", "Hello Docker"]
