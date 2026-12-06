@@ -1,4 +1,4 @@
 FROM alpine:latest
-RUN dnf install nginx -y
+RUN apk add nginx
 EXPOSE 8080
 CMD ["nginx", "-g", "daemon off;"]
